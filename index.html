@@ -3,39 +3,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#16483b">
-<title>EduTantr | Internship Application 2026</title>
+<meta name="theme-color" content="#123f35">
+<meta name="description" content="Apply for the EduTantr Internship and Training Programme 2026.">
+<title>EduTantr | Internship Programme 2026</title>
 <style>
-:root{--green:#126b5b;--dark:#123f35;--mint:#e8f4e9;--light:#f5f9f5;--border:#c9d9cf}
+:root{--green:#126b5b;--dark:#123f35;--mint:#e8f4e9;--light:#f5f9f5;--border:#d4e1d8;--muted:#64796e}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:Arial,sans-serif;background:var(--light);color:var(--dark)}
-header{min-height:86px;background:#fff;border-bottom:1px solid #d8e4dc;display:flex;align-items:center;justify-content:space-between;padding:12px 4%}
-.brand{display:flex;align-items:center;gap:13px;font-size:27px;font-weight:bold;color:var(--dark)}
-.brand img{width:53px;height:53px;object-fit:contain}.brand span{color:var(--green)}
-.header-btn{padding:15px 24px;border:1px solid var(--green);color:var(--green);border-radius:9px;text-decoration:none;font-weight:bold}
-.container{max-width:1500px;margin:auto;padding:34px 4%;display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:stretch}
-.intro{background:linear-gradient(145deg,#edf7ed,#e1f0e6);border:1px solid #cbded0;border-radius:21px;padding:55px 52px;min-height:650px}
-.tag{font-size:14px;font-weight:bold;letter-spacing:1px;color:#286b59}
-.priority{display:inline-block;background:#dcefe0;padding:8px 12px;border-radius:5px;margin-top:15px;font-size:12px;font-weight:bold}
-.intro h1{font-family:Georgia,serif;font-size:clamp(43px,5vw,68px);line-height:1.08;letter-spacing:-2px;margin:40px 0 25px;color:#123f35}
-.intro h1 em{color:#167663}.intro p{max-width:520px;font-size:19px;line-height:1.7;color:#42665b}
-.primary-btn{display:inline-block;margin-top:12px;padding:18px 25px;background:var(--green);color:#fff;text-decoration:none;border-radius:9px;font-size:16px;font-weight:bold}
-.programme-link{display:block;margin-top:28px;color:var(--green);font-weight:bold}
-.form-card{background:#fff;border:1px solid #d4e1d8;border-radius:21px;padding:42px}
-.form-tag{font-size:13px;letter-spacing:1px;font-weight:bold;color:#286b59}
-.form-card h2{font-family:Georgia,serif;font-size:40px;font-weight:normal;letter-spacing:-1.5px;margin:18px 0 25px}
-.form-group{margin-bottom:19px}label{display:block;font-size:16px;font-weight:bold;margin-bottom:9px}
-input,select,textarea{width:100%;padding:16px;border:1px solid #b9d0c1;border-radius:9px;background:#fcfefc;font-size:16px;color:#23483b;outline:none}
+header{min-height:78px;background:#fff;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:12px 6%;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:bold;color:var(--dark)}
+.brand img{width:48px;height:48px;object-fit:contain}.brand span{color:var(--green)}
+.header-btn,.primary-btn{padding:14px 22px;background:var(--green);color:white;border-radius:8px;text-decoration:none;font-weight:bold;display:inline-block}
+.container{max-width:1380px;margin:auto;padding:40px 5%}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:stretch}
+.intro{background:linear-gradient(145deg,#edf7ed,#e1f0e6);border:1px solid #cbded0;border-radius:22px;padding:55px 45px;min-height:620px;display:flex;flex-direction:column;justify-content:center}
+.tag,.form-tag{font-size:12px;font-weight:bold;letter-spacing:1.5px;color:#286b59}
+.priority{display:inline-block;width:fit-content;background:#dcefe0;padding:9px 13px;border-radius:5px;margin-top:18px;font-size:11px;font-weight:bold;letter-spacing:.5px}
+.intro h1{font-family:Georgia,serif;font-size:clamp(42px,5vw,66px);line-height:1.08;letter-spacing:-2px;margin:30px 0 20px}
+.intro h1 em{color:#167663}.intro p{max-width:550px;font-size:17px;line-height:1.8;color:#42665b}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.benefit{background:#ffffffb8;border:1px solid #d1e2d5;padding:14px;border-radius:9px;font-size:13px;font-weight:bold}
+.programme-link{display:block;margin-top:23px;color:var(--green);font-weight:bold;text-decoration:none;font-size:14px}
+.form-card{background:#fff;border:1px solid var(--border);border-radius:21px;padding:38px;box-shadow:0 12px 35px #123f3509}
+.form-card h2,.section-heading h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-1px}
+.form-card h2{font-size:37px;margin:17px 0 10px}
+.form-description{font-size:14px;line-height:1.7;color:var(--muted);margin-bottom:27px}
+.form-group{margin-bottom:19px}label{display:block;font-size:14px;font-weight:bold;margin-bottom:9px}
+.optional{font-size:11px;color:#788b80;font-weight:normal}
+input,select,textarea{width:100%;padding:15px;border:1px solid #b9d0c1;border-radius:9px;background:#fcfefc;font-size:15px;color:#23483b;outline:none;font-family:Arial,sans-serif}
 input:focus,select:focus,textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px #126b5b15}
-textarea{min-height:120px;resize:vertical}
-.submit-btn{width:100%;padding:18px;background:var(--green);border:0;color:#fff;font-size:17px;font-weight:bold;border-radius:9px;cursor:pointer}
-.submit-btn:hover{background:#0c5145}.submit-btn:disabled{opacity:.6;cursor:wait}
-.note{font-size:12px;color:#7b8b80;line-height:1.6;margin-top:16px}
+textarea{min-height:110px;resize:vertical}
+.file-help,.note{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+.submit-btn{width:100%;padding:17px;background:var(--green);border:0;color:#fff;font-size:16px;font-weight:bold;border-radius:9px;cursor:pointer}
+.submit-btn:hover,.primary-btn:hover,.header-btn:hover{background:#0c5145}.submit-btn:disabled{opacity:.6;cursor:wait}
 #status{margin-top:15px;font-weight:bold;font-size:14px;line-height:1.6}
-.success{padding:20px;text-align:center;background:#e8f4e9;border-radius:10px;color:#126b5b}
-footer{text-align:center;padding:25px;color:#718278;font-size:13px}
-@media(max-width:900px){.container{grid-template-columns:1fr;padding:20px}.intro{min-height:auto;padding:35px 28px}.intro h1{font-size:46px;margin-top:25px}.intro p{font-size:16px}.form-card{padding:28px 22px}.form-card h2{font-size:33px}}
-@media(max-width:480px){header{min-height:70px;padding:10px 16px}.brand{font-size:21px}.brand img{width:43px;height:43px}.header-btn{padding:11px 13px;font-size:12px}}
+.success{padding:25px;text-align:center;background:var(--mint);border-radius:12px;color:var(--green)}
+.success h2{font-family:Georgia,serif}
+.section-heading{text-align:center;margin-bottom:35px}
+.section-heading h2{font-size:38px;margin:12px 0}
+.section-heading p{color:var(--muted);line-height:1.7;max-width:650px;margin:auto}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature-card{background:#fff;border:1px solid var(--border);border-radius:15px;padding:26px}
+.feature-icon{font-size:29px;margin-bottom:14px}
+.feature-card h3{font-family:Georgia,serif;font-size:21px;font-weight:normal;margin:5px 0 12px}
+.feature-card p{color:var(--muted);font-size:14px;line-height:1.7}
+.domain-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.domain-item{width:100%;font-family:inherit;color:var(--dark);cursor:pointer;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.domain-item:hover,.domain-item:focus-visible{border-color:var(--green);background:#f0f8f1;transform:translateY(-2px);outline:none}
+.domain-item[aria-pressed="true"]{background:var(--mint);border-color:var(--green);color:var(--green);box-shadow:0 0 0 2px #126b5b18}
+.domain-detail{display:none;max-width:850px;margin:24px auto 0;padding:26px;background:#fff;border:1px solid var(--border);border-left:4px solid var(--green);border-radius:12px;box-shadow:0 8px 24px #123f3509}
+.domain-detail.is-visible{display:block}
+.domain-detail h3{font-family:Georgia,serif;font-size:26px;font-weight:normal;margin:0 0 10px}
+.domain-detail p{color:var(--muted);font-size:14px;line-height:1.75}
+.domain-detail strong{display:block;margin-top:15px;font-size:13px}
+.domain-detail ul{color:var(--muted);font-size:14px;line-height:1.8;padding-left:20px;margin-bottom:0}
+.domain-note{text-align:center;color:var(--muted);font-size:12px;line-height:1.6;margin:18px auto 0;max-width:760px}
+.domain-item{background:#fff;border:1px solid var(--border);padding:17px 12px;text-align:center;border-radius:10px;font-size:14px;font-weight:bold}
+.faq{max-width:850px;margin:auto}
+details{background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:bold;font-size:14px}
+details p{color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:0}
+footer{text-align:center;padding:28px 15px;background:#fff;border-top:1px solid var(--border);color:#718278;font-size:12px;line-height:1.7}
+@media(max-width:950px){.hero{grid-template-columns:1fr}.intro{min-height:auto}.features{grid-template-columns:1fr 1fr}.domain-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){header{min-height:70px;padding:10px 16px}.brand{font-size:21px}.brand img{width:42px;height:42px}.header-btn{padding:11px 13px;font-size:12px}.container{padding:24px 15px}.intro{padding:35px 25px}.intro h1{font-size:43px}.intro p{font-size:15px}.form-card{padding:27px 20px}.form-card h2{font-size:32px}.features{grid-template-columns:1fr}.domain-grid{grid-template-columns:1fr 1fr}.section-heading h2{font-size:31px}}
 </style>
 </head>
 <body>
@@ -43,86 +73,168 @@ footer{text-align:center;padding:25px;color:#718278;font-size:13px}
   <div class="brand"><img src="/logo.png" alt="EduTantr Logo">Edu<span>Tantr</span></div>
   <a href="#application" class="header-btn">Apply Now →</a>
 </header>
-
-<main class="container">
-  <section class="intro">
+<main>
+<section class="container hero">
+  <div class="intro">
     <div class="tag">INTERNSHIP &amp; TRAINING / 2026</div>
     <div class="priority">PRIORITY CAMPUS ALLOCATION</div>
     <h1>Build skills you can <em>show in your work.</em></h1>
-    <p>Choose from exciting learning domains. Practise what you learn through guided assignments and build a project you can explain in an interview.</p>
-    <a href="#application" class="primary-btn">Start my application &nbsp; →</a>
-    <a href="https://www.edutantr.in/" target="_blank" rel="noopener noreferrer" class="programme-link">Programme website</a>
-  </section>
-
+    <p>Explore exciting career domains with EduTantr. Learn practical skills, work on guided assignments and build projects that help you grow professionally and confidently.</p>
+    <div class="benefits">
+      <div class="benefit">🎯 Career-focused domains</div>
+      <div class="benefit">💻 Online learning</div>
+      <div class="benefit">📚 Guided assignments</div>
+      <div class="benefit">🚀 Practical project work</div>
+    </div>
+    <a href="#application" class="primary-btn">Start my application →</a>
+    <a href="https://www.edutantr.in/" target="_blank" rel="noopener noreferrer" class="programme-link">Explore EduTantr website ↗</a>
+  </div>
   <section class="form-card" id="application">
-    <div class="form-tag">EDUTANTR - 2026 INTAKE</div>
+    <div class="form-tag">EDUTANTR · 2026 INTAKE</div>
     <div class="priority">PRIORITY CAMPUS ALLOCATION</div>
     <h2>Start your application</h2>
-
+    <p class="form-description">Complete the form below to apply for the EduTantr Internship Programme. Fields marked with * are required.</p>
     <form id="applicationForm">
-      <div class="form-group"><label for="name">Name *</label><input id="name" name="name" type="text" placeholder="Enter your name" maxlength="100" required></div>
+      <div class="form-group"><label for="name">Name *</label><input id="name" name="name" type="text" placeholder="Enter your full name" maxlength="100" required></div>
       <div class="form-group"><label for="phone">WhatsApp Number *</label><input id="phone" name="phone" type="tel" placeholder="9876543210" maxlength="20" required></div>
       <div class="form-group"><label for="email">Email ID *</label><input id="email" name="email" type="email" placeholder="Enter your email ID" maxlength="150" required></div>
       <div class="form-group"><label for="college">College *</label><input id="college" name="college" type="text" placeholder="Enter your college name" maxlength="200" required></div>
-      <div class="form-group"><label for="collegeEmail">College Mail ID</label><input id="collegeEmail" name="collegeEmail" type="email" placeholder="name@college.edu" maxlength="150"></div>
+      <div class="form-group"><label for="collegeEmail">College Mail ID <span class="optional">(Optional)</span></label><input id="collegeEmail" name="collegeEmail" type="email" placeholder="name@college.edu" maxlength="150"></div>
       <div class="form-group"><label for="department">Department *</label><input id="department" name="department" type="text" placeholder="Enter your department" maxlength="150" required></div>
-      <div class="form-group"><label for="year">Year of Study *</label><select id="year" name="year" required><option value="">Select your year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>5th Year</option><option>Recent Graduate</option><option>Other</option></select></div>
-      <div class="form-group"><label for="domain">Interested Domain *</label><select id="domain" name="domain" required><option value="">Select your domain</option><option>Artificial Intelligence</option><option>Machine Learning</option><option>Data Science</option><option>Web Development</option><option>App Development</option><option>Python Programming</option><option>Java Programming</option><option>Cyber Security</option><option>Cloud Computing</option><option>UI/UX Design</option><option>Digital Marketing</option><option>Other</option></select></div>
-      <div class="form-group"><label for="startDate">Preferred Start Date *</label><input id="startDate" name="startDate" type="date" required></div>
-      <div class="form-group"><label for="motivation">Why do you want to do this internship? *</label><textarea id="motivation" name="motivation" placeholder="Tell us why you are interested in this internship..." minlength="15" maxlength="3000" required></textarea></div>
+      <div class="form-group"><label for="year">Year of Study *</label><select id="year" name="year" required><option value="">Select your year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>Graduate</option><option>Post Graduate</option></select></div>
+      <div class="form-group"><label for="domain">Interested Domain *</label><select id="domain" name="domain" required><option value="">Select your interested domain</option><option>AIML</option><option>Data Analysis</option><option>Full Stack Web Development</option><option>Cloud Computing</option><option>Cyber Security</option><option>UI/UX</option><option>Embedded Systems</option><option>VLSI</option><option>Digital Marketing</option><option>Auto Cad</option><option>Finance and Tally</option><option>Data Science</option></select></div>
+      <div class="form-group"><label for="language">Language *</label><select id="language" name="language" required><option value="">Select your preferred language</option><option>English</option><option>Telugu</option><option>Hindi</option><option>Kannada</option><option>Tamil</option><option>Malayalam</option><option>Other</option></select></div>
+      <hr style="border:0;border-top:1px solid var(--border);margin:26px 0">
+      <h3 style="font-family:Georgia,serif;font-weight:normal;font-size:23px;margin:0 0 18px">Referral Details <span class="optional">(Optional)</span></h3>
+      <div class="form-group"><label for="referralName">Friend's Name <span class="optional">(Optional)</span></label><input id="referralName" name="referralName" type="text" placeholder="Enter friend's name" maxlength="100"></div>
+      <div class="form-group"><label for="referralPhone">Friend's Mobile Number <span class="optional">(Optional)</span></label><input id="referralPhone" name="referralPhone" type="tel" placeholder="Enter friend's mobile number" maxlength="20"></div>
+      <div class="form-group"><label for="referralCode">Referral Code <span class="optional">(Optional)</span></label><input id="referralCode" name="referralCode" type="text" placeholder="Enter referral code" maxlength="50"></div>
+      <div class="form-group"><label for="preferredMonth">Preferred Start Month *</label><input id="preferredMonth" name="preferredMonth" type="month" required></div>
+      <div class="form-group"><label for="resume">Upload Resume <span class="optional">(Optional)</span></label><input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx"><p class="file-help">Accepted formats: PDF, DOC, DOCX. Maximum file size: 3 MB.</p></div>
+      <div class="form-group"><label for="motivation">Why do you want to do this internship? <span class="optional">(Optional)</span></label><textarea id="motivation" name="motivation" placeholder="Tell us about your interests and goals..." maxlength="3000"></textarea></div>
+      <div style="border-top:1px solid var(--border);margin:25px 0 18px;padding-top:20px">
+        <h3 style="font-family:Georgia,serif;font-size:23px;font-weight:normal;margin:0 0 12px">Registration Fees</h3>
+        <p style="margin:8px 0;color:var(--dark)"><strong>Online Registration:</strong> ₹5,000</p>
+        <p style="margin:8px 0;color:var(--dark)"><strong>Offline Registration:</strong> ₹8,000</p>
+      </div>
       <button type="submit" class="submit-btn" id="submitBtn">Submit Application →</button>
       <div id="status" role="status" aria-live="polite"></div>
       <p class="note">By submitting this form, you confirm that the information provided is accurate and agree that Next Gen EduTantr Pvt Ltd may contact you regarding this internship.</p>
     </form>
-
-    <div id="successMessage" class="success" hidden>
-      <h2>Application Submitted!</h2><p>Thank you for applying to EduTantr.</p>
-      <p>Your Application ID:</p><strong id="applicationId"></strong>
-    </div>
+    <div id="successMessage" class="success" hidden><h2>Application Submitted!</h2><p>Thank you for applying to EduTantr.</p><p>Your Application ID:</p><strong id="applicationId"></strong></div>
   </section>
+</section>
+<section class="container">
+  <div class="section-heading"><div class="tag">WHY EDUTANTR?</div><h2>Learning beyond the classroom</h2><p>Develop practical capabilities through structured learning, guided work and project-based experience.</p></div>
+  <div class="features">
+    <div class="feature-card"><div class="feature-icon">🎯</div><h3>Career-focused learning</h3><p>Explore specialised domains and develop skills aligned with your academic and professional interests.</p></div>
+    <div class="feature-card"><div class="feature-icon">💡</div><h3>Practical project work</h3><p>Apply what you learn through assignments and build projects that demonstrate your abilities.</p></div>
+    <div class="feature-card"><div class="feature-icon">🚀</div><h3>Build your future</h3><p>Strengthen your knowledge, gain practical exposure and prepare yourself for future opportunities.</p></div>
+  </div>
+</section>
+<section class="container">
+  <div class="section-heading"><div class="tag">EXPLORE YOUR INTEREST</div><h2>Choose your learning domain</h2><p>Select the domain that matches your interests and career goals.</p></div>
+  <div class="domain-grid" id="learningDomainGrid">
+    <button type="button" class="domain-item" data-domain="aiml" aria-pressed="false">AIML</button>
+    <button type="button" class="domain-item" data-domain="data-analysis" aria-pressed="false">Data Analysis</button>
+    <button type="button" class="domain-item" data-domain="full-stack" aria-pressed="false">Full Stack Web Development</button>
+    <button type="button" class="domain-item" data-domain="cloud" aria-pressed="false">Cloud Computing</button>
+    <button type="button" class="domain-item" data-domain="cyber-security" aria-pressed="false">Cyber Security</button>
+    <button type="button" class="domain-item" data-domain="ui-ux" aria-pressed="false">UI/UX</button>
+    <button type="button" class="domain-item" data-domain="embedded" aria-pressed="false">Embedded Systems</button>
+    <button type="button" class="domain-item" data-domain="vlsi" aria-pressed="false">VLSI</button>
+    <button type="button" class="domain-item" data-domain="digital-marketing" aria-pressed="false">Digital Marketing</button>
+    <button type="button" class="domain-item" data-domain="autocad" aria-pressed="false">Auto Cad</button>
+    <button type="button" class="domain-item" data-domain="finance-tally" aria-pressed="false">Finance and Tally</button>
+    <button type="button" class="domain-item" data-domain="data-science" aria-pressed="false">Data Science</button>
+  </div>
+  <div class="domain-detail" id="domainDetail" aria-live="polite" aria-atomic="true">
+    <h3 id="domainDetailTitle"></h3>
+    <p id="domainDetailDescription"></p>
+    <strong>What you can explore</strong>
+    <ul id="domainDetailTopics"></ul>
+  </div>
+  <p class="domain-note">The topics shown are indicative learning areas. Please contact EduTantr to confirm the current programme curriculum, schedule and availability.</p>
+</section>
+<section class="container">
+  <div class="section-heading"><div class="tag">COMMON QUESTIONS</div><h2>Before you apply</h2></div>
+  <div class="faq">
+    <details><summary>Who can apply for this internship?</summary><p>Students, graduates and postgraduates interested in developing practical skills in the available domains can apply.</p></details>
+    <details><summary>Is uploading a resume compulsory?</summary><p>No. Resume upload is optional. You can submit your application without attaching a resume.</p></details>
+    <details><summary>Can I choose my preferred domain?</summary><p>Yes. Select your preferred domain from the available options in the application form.</p></details>
+    <details><summary>What happens after I submit my application?</summary><p>Your application will be received by EduTantr. Keep your registered email and WhatsApp number active for further communication.</p></details>
+  </div>
+</section>
 </main>
-<footer>© 2026 NEXT GEN EDUTANTR PVT LTD. All Rights Reserved.</footer>
-
+<footer>© 2026 NEXT GEN EDUTANTR PVT LTD. All Rights Reserved.<br>Please keep your registered contact details active for programme-related communication.</footer>
 <script>
-const form = document.getElementById("applicationForm");
-const statusBox = document.getElementById("status");
-const submitBtn = document.getElementById("submitBtn");
-const dateInput = document.getElementById("startDate");
-dateInput.min = new Date().toISOString().slice(0, 10);
+const form=document.getElementById("applicationForm");
+const statusBox=document.getElementById("status");
+const submitBtn=document.getElementById("submitBtn");
+const monthInput=document.getElementById("preferredMonth");
+const resumeInput=document.getElementById("resume");
 
-form.addEventListener("submit", async (event) => {
+const learningDomains={
+  "aiml":{title:"Artificial Intelligence & Machine Learning (AIML)",description:"Explore how computers can learn from data, recognise patterns and support intelligent applications. Build an understanding of AI and machine-learning concepts through practical examples and project work.",topics:["Python and data preparation fundamentals","Machine-learning concepts and model workflows","AI applications, evaluation and practical projects"]},
+  "data-analysis":{title:"Data Analysis",description:"Learn how to turn raw information into useful insights. Explore ways to clean, organise, analyse and present data so that people and organisations can make informed decisions.",topics:["Spreadsheets and data cleaning","Exploratory analysis and visualisation","Reports, dashboards and communicating insights"]},
+  "full-stack":{title:"Full Stack Web Development",description:"Discover how modern websites and web applications are designed and built from end to end, covering the user-facing interface as well as the server and data layers.",topics:["HTML, CSS and JavaScript fundamentals","Frontend interfaces and responsive design","Backend, APIs, databases and deployment basics"]},
+  "cloud":{title:"Cloud Computing",description:"Understand how applications and digital services use cloud platforms to store data, run software and scale resources. Explore the foundations of modern cloud infrastructure.",topics:["Cloud concepts and service models","Compute, storage, networking and access basics","Deployment, monitoring and cloud security fundamentals"]},
+  "cyber-security":{title:"Cyber Security",description:"Explore the practices used to protect devices, networks, applications and information. Develop awareness of common threats and learn foundational defensive security concepts.",topics:["Networking, operating-system and security basics","Threat awareness and vulnerability concepts","Security practices, monitoring and safe lab exercises"]},
+  "ui-ux":{title:"UI/UX Design",description:"Learn to design digital experiences that are clear, useful and easy to navigate. Explore how user research, interface design and prototyping come together in a product.",topics:["User research and understanding user needs","Wireframes, layouts and visual interface design","Prototyping, usability and design iteration"]},
+  "embedded":{title:"Embedded Systems",description:"Discover how software interacts with electronic hardware in devices and connected systems. Explore the fundamentals behind controllers, sensors and real-time applications.",topics:["Microcontroller and embedded-system basics","Sensors, input/output and interfacing","Programming, testing and small hardware projects"]},
+  "vlsi":{title:"VLSI Design",description:"Get introduced to the design concepts behind very large-scale integrated circuits and modern semiconductor chips, from digital logic foundations to design workflows.",topics:["Digital electronics and logic design","Introduction to semiconductor and chip-design concepts","HDL fundamentals and simulation workflows"]},
+  "digital-marketing":{title:"Digital Marketing",description:"Understand how organisations reach and engage audiences online. Explore digital channels, content, search visibility and performance measurement.",topics:["Content strategy and social media fundamentals","Search engine optimisation and online campaigns","Analytics, audience insights and campaign measurement"]},
+  "autocad":{title:"AutoCAD",description:"Learn the fundamentals of computer-aided design and technical drafting. Explore how accurate 2D drawings and introductory 3D models can communicate design ideas.",topics:["Drawing tools, coordinates and precision drafting","Layers, dimensions, annotations and layouts","Introductory 3D concepts and drawing documentation"]},
+  "finance-tally":{title:"Finance and Tally",description:"Build foundational knowledge of business accounting and financial record-keeping. Explore how accounting software supports everyday bookkeeping and business reports.",topics:["Accounting principles and transaction entries","Ledgers, vouchers, GST and inventory concepts","Tally workflows and basic financial reports"]},
+  "data-science":{title:"Data Science",description:"Explore the process of using data, statistics and programming to answer questions and build predictive solutions. Learn how data moves from preparation to modelling and interpretation.",topics:["Python, statistics and data preparation","Data exploration and visualisation","Introductory predictive modelling and project work"]}
+};
+
+const domainGrid=document.getElementById("learningDomainGrid");
+const domainDetail=document.getElementById("domainDetail");
+domainGrid.addEventListener("click",(event)=>{
+  const selected=event.target.closest("button[data-domain]");
+  if(!selected)return;
+  const info=learningDomains[selected.dataset.domain];
+  if(!info)return;
+  domainGrid.querySelectorAll(".domain-item").forEach((button)=>{
+    const active=button===selected;
+    button.setAttribute("aria-pressed",String(active));
+  });
+  document.getElementById("domainDetailTitle").textContent=info.title;
+  document.getElementById("domainDetailDescription").textContent=info.description;
+  const topicList=document.getElementById("domainDetailTopics");
+  topicList.replaceChildren(...info.topics.map((topic)=>{
+    const item=document.createElement("li");
+    item.textContent=topic;
+    return item;
+  }));
+  domainDetail.classList.add("is-visible");
+  domainDetail.scrollIntoView({behavior:"smooth",block:"nearest"});
+});
+const now=new Date();
+monthInput.min=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0");
+function readFileAsBase64(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result).split(",")[1]);reader.onerror=()=>reject(new Error("Unable to read the resume file."));reader.readAsDataURL(file);});}
+form.addEventListener("submit",async(event)=>{
   event.preventDefault();
-  if (!form.reportValidity()) return;
-
-  const data = Object.fromEntries(new FormData(form).entries());
-  if (data.phone.replace(/\D/g, "").length < 7) {
-    statusBox.style.color = "#b42318";
-    statusBox.textContent = "Please enter a valid phone number.";
-    return;
+  if(!form.reportValidity())return;
+  const data=Object.fromEntries(new FormData(form).entries());
+  if(data.phone.replace(/\D/g,"").length<7){statusBox.style.color="#b42318";statusBox.textContent="Please enter a valid phone number.";return;}
+  const resumeFile=resumeInput.files[0];
+  if(resumeFile){
+    if(!/\.(pdf|doc|docx)$/i.test(resumeFile.name)){statusBox.style.color="#b42318";statusBox.textContent="Please upload a PDF, DOC or DOCX resume.";return;}
+    if(resumeFile.size>3*1024*1024){statusBox.style.color="#b42318";statusBox.textContent="Resume size must not exceed 3 MB.";return;}
   }
-
-  submitBtn.disabled = true;
-  submitBtn.textContent = "Submitting...";
-  statusBox.textContent = "";
-
-  try {
-    const response = await fetch("/api/applications", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify(data)
-    });
-    const result = await response.json();
-    if (!response.ok) throw new Error(result.error || "Application submission failed.");
-
-    document.getElementById("applicationId").textContent = result.applicationId;
-    form.hidden = true;
-    document.getElementById("successMessage").hidden = false;
-  } catch (error) {
-    statusBox.style.color = "#b42318";
-    statusBox.textContent = error.message;
-    submitBtn.disabled = false;
-    submitBtn.textContent = "Submit Application →";
-  }
+  submitBtn.disabled=true;submitBtn.textContent="Submitting...";statusBox.textContent="";
+  try{
+    const payload={name:data.name,phone:data.phone,email:data.email,college:data.college,collegeEmail:data.collegeEmail||"",department:data.department,year:data.year,domain:data.domain,language:data.language,startDate:data.preferredMonth,motivation:(data.motivation||"").trim(),referralName:(data.referralName||"").trim(),referralPhone:(data.referralPhone||"").trim(),referralCode:(data.referralCode||"").trim()};
+    if(resumeFile)payload.resume={fileName:resumeFile.name,mimeType:resumeFile.type,dataBase64:await readFileAsBase64(resumeFile)};
+    const response=await fetch("/api/applications",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+    const result=await response.json();
+    if(!response.ok)throw new Error(result.error||"Application submission failed. Please try again.");
+    document.getElementById("applicationId").textContent=result.applicationId;
+    form.hidden=true;document.getElementById("successMessage").hidden=false;
+    document.getElementById("successMessage").scrollIntoView({behavior:"smooth",block:"center"});
+  }catch(error){statusBox.style.color="#b42318";statusBox.textContent=error.message;submitBtn.disabled=false;submitBtn.textContent="Submit Application →";}
 });
 </script>
 </body>
